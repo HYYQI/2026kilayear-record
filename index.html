@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>分数变化趋势</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <header>
+    <span class="dot"></span>
+    <span>分数变化趋势</span>
+    <span class="meta-badge" id="metaBadge"></span>
+  </header>
+
+  <div class="toolbar">
+    <label class="round-label" for="roundSelect">轮次</label>
+    <select id="roundSelect" class="round-select"></select>
+  </div>
+
+  <div id="chart"></div>
+  <div id="status">正在加载…</div>
+
+  <script src="./vendor/echarts.min.js"></script>
+  <script src="./vendor/sql-wasm.js"></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
